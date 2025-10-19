@@ -1,0 +1,15 @@
+{
+  "name": "figma-detach-nesting",
+  "version": "1.0.0",
+  "description": "Plugin Figma per detach ricorsivo di componenti annidati",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.90.0",
+    "typescript": "^5.3.3"
+  }
+}
